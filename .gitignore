@@ -1,0 +1,5 @@
+.DS_Store
+
+**/cpp/build/
+**/java/build/
+**/typescript/build/
